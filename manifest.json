@@ -1,0 +1,10 @@
+{
+  "id": "hide-syntax",
+  "name": "Hide Markdown Syntax",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Hide markdown syntax markers in Live Preview even while editing, with a callout-safe \"hide everything\" mode, per-element toggles, and a command to switch it on/off.",
+  "author": "patnaik93",
+  "authorUrl": "https://github.com/patnaik93",
+  "isDesktopOnly": false
+}
